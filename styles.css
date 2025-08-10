@@ -72,6 +72,15 @@ Layout
 	align-items: center;
 }
 
+.container {
+	max-width: 375px;
+	margin: 0 auto;
+}
+
+.post + .post {
+	border-top: 25px #EDEDED solid;
+}
+
 .post-header {
 	column-gap: .75rem;
 	margin: .5rem .75rem;
@@ -88,6 +97,15 @@ Layout
 
 .icons {
 	margin-left: -7px;
+}
+
+.icon {
+	transition: opacity 150ms ease;
+}
+
+.icon:hover,
+.icon:focus {
+	opacity: .5;
 }
 
 .likes,
